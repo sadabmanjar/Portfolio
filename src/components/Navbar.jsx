@@ -4,12 +4,12 @@ import { useTheme } from '../context/ThemeContext';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 
 const navLinks = [
-  { id: 'about',        label: 'About'        },
-  { id: 'skills',       label: 'Skills'       },
-  { id: 'projects',     label: 'Projects'     },
-  { id: 'experience',   label: 'Experience'   },
-  { id: 'achievements', label: 'Achievements' },
-  { id: 'contact',      label: 'Contact'      },
+  { id: 'about',        label: 'About',        path: '/#about'        },
+  { id: 'skills',       label: 'Skills',       path: '/#skills'       },
+  { id: 'projects',     label: 'Projects',     path: '/#projects'     },
+  { id: 'experience',   label: 'Experience',   path: '/#experience'   },
+  { id: 'achievements', label: 'Achievements', path: '/#achievements' },
+  { id: 'contact',      label: 'Contact',      path: '/#contact'      },
 ];
 
 const Navbar = () => {
@@ -48,9 +48,11 @@ const Navbar = () => {
   // Update active section based on route
   useEffect(() => {
     if (location.pathname === '/') {
-      if (location.hash === '#about') setActiveSection('about');
-      else if (location.hash === '#projects') setActiveSection('projects');
-      else setActiveSection('home');
+      if (location.hash) {
+        setActiveSection(location.hash.replace('#', ''));
+      } else {
+        setActiveSection('home');
+      }
     } else {
       const activePath = location.pathname.replace('/', '');
       setActiveSection(activePath);

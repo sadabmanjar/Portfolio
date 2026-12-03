@@ -20,9 +20,9 @@ const Home = () => {
       <Skills />
       <Projects />
       <Experience />
+      <Achievements />
       <Education />
       <Certifications />
-      <Achievements />
       <Contact />
       <Footer />
     </>

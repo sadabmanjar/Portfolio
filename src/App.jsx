@@ -99,29 +99,6 @@ const App = () => {
         </AnimatePresence>
 
         {/* Main Content */}
-        <AnimatePresence>
-          {isLoaded && (
-            <motion.main
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ duration: 0.8 }}
-            >
-              <Navbar />
-              <Suspense fallback={<div className="h-screen bg-bg-main" />}>
-                <Hero />
-                <About />
-                <Skills />
-                <Projects />
-                <Experience />
-                <Achievements />
-                <Education />
-                <Certifications />
-                <Contact />
-                <Footer />
-              </Suspense>
-            </motion.main>
-          )}
-        </AnimatePresence>
         {isLoaded && (
           <main className="flex-grow flex flex-col">
             <Navbar />
