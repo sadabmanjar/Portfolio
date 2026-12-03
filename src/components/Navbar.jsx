@@ -4,13 +4,12 @@ import { useTheme } from '../context/ThemeContext';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 
 const navLinks = [
-  // { id: 'home',       label: 'Home',      path: '/' },
-  { id: 'about',      label: 'About',     path: '/#about' },
-  { id: 'projects',   label: 'Projects',  path: '/#projects' },
-  { id: 'skills',     label: 'Skills',    path: '/#skills' },
-  { id: 'experience', label: 'Experience',path: '/#experience' },
-  { id: 'contact',    label: 'Contact',   path: '/#contact' },
-  { id: 'blog',       label: 'Blog',      path: '/blog' },
+  { id: 'about',        label: 'About'        },
+  { id: 'skills',       label: 'Skills'       },
+  { id: 'projects',     label: 'Projects'     },
+  { id: 'experience',   label: 'Experience'   },
+  { id: 'achievements', label: 'Achievements' },
+  { id: 'contact',      label: 'Contact'      },
 ];
 
 const Navbar = () => {

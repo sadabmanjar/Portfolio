@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { portfolioData } from '../data/portfolio';
 import { useCountUp } from '../hooks/useCountUp';
 
-const StatCard = ({ number, label, suffix = "" }) => {
+const StatCard = ({ number, label, suffix = "", className = "" }) => {
   const { count, ref } = useCountUp(number);
   
   return (
@@ -13,7 +13,7 @@ const StatCard = ({ number, label, suffix = "" }) => {
         hidden: { opacity: 0, y: 20 },
         visible: { opacity: 1, y: 0 }
       }}
-      className="border border-border-main bg-bg-card rounded-lg p-4 text-center group hover:border-accent-cyan/50 transition-colors"
+      className={`border border-border-main bg-bg-card rounded-lg p-4 text-center group hover:border-accent-cyan/50 transition-colors ${className}`}
     >
       <div className="font-orbitron text-3xl text-accent-cyan mb-1">
         {count}{suffix}
@@ -49,7 +49,7 @@ const About = () => {
 
               {/* Profile Photo */}
               <img
-                src="/sadab.jpeg"
+                src="/PFP.jpeg"
                 alt="Md Sadab Manjar"
                 className="absolute inset-0 w-full h-full object-cover object-top z-0 opacity-90"
               />
@@ -102,12 +102,13 @@ const About = () => {
               }
             }
           }}
-          className="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-20"
+          className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 mt-20"
         >
           <StatCard number="3" suffix="rd" label="Year B.Tech" />
           <StatCard number="6" suffix="+" label="Projects Built" />
           <StatCard number="2" suffix="" label="Work Experiences" />
           <StatCard number="3" label="Certifications" />
+          <StatCard number="3" suffix="+" label="Awards Won" className="col-span-2 sm:col-span-1" />
         </motion.div>
       </div>
     </section>
