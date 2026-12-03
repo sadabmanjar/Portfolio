@@ -97,9 +97,9 @@ const App = () => {
                 <Skills />
                 <Projects />
                 <Experience />
+                <Achievements />
                 <Education />
                 <Certifications />
-                <Achievements />
                 <Contact />
                 <Footer />
               </Suspense>

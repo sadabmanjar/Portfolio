@@ -3,12 +3,12 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { useTheme } from '../context/ThemeContext';
 
 const navLinks = [
-  { id: 'hero',       label: 'Home'       },
-  { id: 'about',      label: 'About'      },
-  { id: 'skills',     label: 'Skills'     },
-  { id: 'projects',   label: 'Projects'   },
-  { id: 'experience', label: 'Experience' },
-  { id: 'contact',    label: 'Contact'    },
+  { id: 'about',        label: 'About'        },
+  { id: 'skills',       label: 'Skills'       },
+  { id: 'projects',     label: 'Projects'     },
+  { id: 'experience',   label: 'Experience'   },
+  { id: 'achievements', label: 'Achievements' },
+  { id: 'contact',      label: 'Contact'      },
 ];
 
 const Navbar = () => {
